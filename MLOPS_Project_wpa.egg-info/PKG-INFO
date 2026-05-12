@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: MLOPS-Project-wpa
+Version: 0.1
+Author: LokeshM
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: setuptools
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Requires-Dist: joblib
+Requires-Dist: xgboost
+Requires-Dist: flask
+Dynamic: author
+Dynamic: requires-dist

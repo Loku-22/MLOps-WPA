@@ -1,0 +1,136 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #74ABE2, #5563DE);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow-y: auto;
+}
+
+/* Container */
+.container {
+    background-color: #ffffffee;
+    padding: 40px 50px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 550px;
+    margin: 60px 0;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #2E3A59;
+    font-size: 1.8rem;
+}
+
+/* Form */
+.prediction-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-height: 70vh;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+/* Input Group */
+.input-group {
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    color: #2E3A59;
+    margin-bottom: 6px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+    border-color: #5563DE;
+    outline: none;
+    box-shadow: 0 0 5px rgba(85, 99, 222, 0.4);
+}
+
+/* Button */
+button {
+    background: #5563DE;
+    color: white;
+    font-size: 16px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #3743A3;
+}
+
+/* Prediction Result */
+.result-box {
+    margin-top: 25px;
+    background: #E9EEFF;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.result-box h2 {
+    margin: 0;
+    color: #2E3A59;
+}
+
+.result-box p {
+    font-size: 18px;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Scrollbar for form */
+.prediction-form::-webkit-scrollbar {
+    width: 6px;
+}
+
+.prediction-form::-webkit-scrollbar-thumb {
+    background-color: #5563DE;
+    border-radius: 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 1.4rem;
+    }
+
+    input[type="text"] {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 10px 14px;
+    }
+}

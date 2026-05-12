@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/syle.css">
+    <title>Australia Weather Rain Prediction</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🌦️ Australia Weather Rain Prediction</h1>
+
+        <form method="post" class="prediction-form">
+            {% for feature in features %}
+            <div class="input-group">
+                <label for="{{ feature }}">{{ feature }}</label>
+                <input type="text" name="{{ feature }}" placeholder="Enter {{ feature }}" required>
+            </div>
+            {% endfor %}
+
+            <button type="submit">Predict Rain</button>
+        </form>
+
+        {% if Prediction is not none %}
+        <div class="result-box">
+            <h2>Prediction Result:</h2>
+            <p>{{ Prediction }}</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+
+</html>
